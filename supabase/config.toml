@@ -1,0 +1,27 @@
+# Supabase project settings that matter for security. Apply with `supabase config push`,
+# or set the same values in the dashboard (Authentication -> Providers / Settings).
+project_id = "tutorlane-reference"
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/auth/callback"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+enable_signup = true
+minimum_password_length = 12
+password_requirements = "lower_upper_letters_digits"
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = true
+secure_password_change = true
+# Review finding S-04: password reset and sign-in links must expire. One hour, used once.
+otp_expiry = 3600
+max_frequency = "60s"
+
+[auth.rate_limit]
+email_sent = 30
+sign_in_sign_ups = 30
+token_verifications = 30

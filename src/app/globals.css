@@ -1,0 +1,36 @@
+:root {
+  --ink: #1f2430;
+  --muted: #5f6878;
+  --line: #dfe3ea;
+  --brand: #1f5aa6;
+  --bad: #b42318;
+  --good: #0b7a4b;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #f7f8fa;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 32px 0 8px; }
+p, li { line-height: 1.5; }
+a { color: var(--brand); }
+.topbar { display: flex; gap: 24px; align-items: center; padding: 12px 20px; background: #fff; border-bottom: 1px solid var(--line); }
+.topbar nav { display: flex; gap: 16px; }
+.brand { font-weight: 700; text-decoration: none; color: var(--ink); }
+.who { margin-left: auto; display: flex; gap: 12px; align-items: center; color: var(--muted); font-size: 14px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 16px; }
+.stack { display: grid; gap: 12px; max-width: 420px; }
+label { display: grid; gap: 4px; font-size: 14px; font-weight: 600; }
+input, textarea, select { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; }
+textarea { min-height: 96px; }
+button { font: inherit; font-weight: 600; padding: 10px 16px; border-radius: 8px; border: 0; background: var(--brand); color: #fff; cursor: pointer; }
+button.link { background: none; color: var(--brand); padding: 0; text-decoration: underline; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #9cc0ef; outline-offset: 2px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.muted { color: var(--muted); }
+.notice { padding: 12px 16px; border-radius: 8px; background: #eef4fc; }
+.error { padding: 12px 16px; border-radius: 8px; background: #fdecea; color: var(--bad); }
+.token { font-family: ui-monospace, monospace; word-break: break-all; background: #f1f3f6; padding: 8px; border-radius: 6px; }
