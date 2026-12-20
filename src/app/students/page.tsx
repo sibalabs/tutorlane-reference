@@ -21,7 +21,7 @@ export default async function StudentsPage() {
         {staff.role === "center_admin" ? `Everyone at ${staff.center.name}.` : "The students assigned to you."}
       </p>
       {students.length === 0 ? (
-        <p className="card">No students yet.</p>
+        <p className="card">No students yet.{staff.role === "center_admin" && <> <Link href="/admin/import">Import a CSV</Link> to add them.</>}</p>
       ) : (
         <table className="card">
           <thead><tr><th>Name</th><th>Grade</th></tr></thead>

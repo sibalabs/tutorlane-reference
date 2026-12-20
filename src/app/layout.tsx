@@ -21,6 +21,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           {viewer?.kind === "staff" && (
             <nav aria-label="Main">
               <Link href="/students">Students</Link>
+              {viewer.role === "center_admin" && <Link href="/admin/import">Import</Link>}
               {viewer.role === "center_admin" && <Link href="/admin/audit">Audit log</Link>}
             </nav>
           )}

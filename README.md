@@ -22,6 +22,7 @@ All data in this repository is invented.
 | **S-05** Medium | Edits to progress notes left no history | An append-only audit log of every change, with old and new values. Not even the database owner can edit it | [`04_audit_log.sql`](db/tests/04_audit_log.sql) |
 | **S-06** Low | An old cloud key was still in the code history | No service-role key anywhere in the app, `.env` files ignored, and every push scanned for secrets | [`ci.yml`](.github/workflows/ci.yml) |
 | **TL-118** | The parent PDF report was copied once per center (46 h billed vs. 18 to 24 h) | One report model and one template; a center's name and color are data | [`reports.test.ts`](tests/reports.test.ts) |
+| **TL-130** | The CSV import was rewritten twice and still had no tests for bad files (26 h vs. 10 to 14 h) | Every row is checked before anything is saved, problems are listed by line number, and re-importing the same file is safe | [`import.test.ts`](tests/import.test.ts) |
 | **Health** | Tests didn't run before deploys; deploys ran from a laptop | Type check, lint, unit tests, a production build, the database access tests and a secret scan on every pull request | [`ci.yml`](.github/workflows/ci.yml) |
 
 ## How it's built
