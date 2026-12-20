@@ -43,6 +43,17 @@ src/app/               staff pages, parent portal, download route
 tests/                 unit tests (Node's built-in test runner)
 ```
 
+## Decisions
+
+Short records of the choices a reviewer would ask about, and why:
+
+1. [Keep centers apart in the database, not in each route](docs/adr/0001-center-isolation-in-the-database.md)
+2. [Private report files, handed out through 60-second links](docs/adr/0002-private-files-and-short-links.md)
+3. [One report template for every center](docs/adr/0003-one-report-template.md)
+4. [Links that expire: password resets and parent invites](docs/adr/0004-invite-links-and-auth-settings.md)
+
+Before real student data goes in, work through the [launch checklist](docs/launch-checklist.md).
+
 ## Run the tests
 
 ```bash
